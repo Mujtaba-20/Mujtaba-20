@@ -14,11 +14,13 @@
 
 ## Tech Stack
 
-**AI/ML &amp; Backend**  
-![Python](https://img.shields.io/badge/Python-22272e?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-22272e?style=for-the-badge&logo=pandas&logoColor=white) ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-22272e?style=for-the-badge&logo=scikitlearn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-22272e?style=for-the-badge&logo=fastapi&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-22272e?style=for-the-badge)
-
-**Generative AI &amp; Developer Tools**  
-![Generative AI](https://img.shields.io/badge/Generative_AI-22272e?style=for-the-badge) ![LLMs](https://img.shields.io/badge/LLMs-22272e?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-22272e?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI_Agents-22272e?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-22272e?style=for-the-badge&logo=langchain&logoColor=white) ![Antigravity](https://img.shields.io/badge/Antigravity-22272e?style=for-the-badge) ![Claude](https://img.shields.io/badge/Claude-22272e?style=for-the-badge&logo=anthropic&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-22272e?style=for-the-badge&logo=cursor&logoColor=white)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,sklearn,postgres,ts,react,nextjs,tailwind,aws,azure,cloudflare,docker,git,linux,vscode&amp;perline=8&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,fastapi,sklearn,postgres,ts,react,nextjs,tailwind,aws,azure,cloudflare,docker,git,linux,vscode&amp;perline=8&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,fastapi,sklearn,postgres,ts,react,nextjs,tailwind,aws,azure,cloudflare,docker,git,linux,vscode&amp;perline=8&amp;theme=light" alt="Python, FastAPI, Scikit-learn, PostgreSQL, TypeScript, React, Next.js, Tailwind, AWS, Azure, Cloudflare, Docker, Git, Linux, and VS Code" />
+  </picture>
+</div>
 
 ## Featured Projects
 
