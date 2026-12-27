@@ -33,8 +33,8 @@
 ## GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats for YOUR_USERNAME" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages for YOUR_USERNAME" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mujtaba-20&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats for Mujtaba-20" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mujtaba-20&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages for Mujtaba-20" />
 </div>
 
 ## Contribution Snake
