@@ -8,8 +8,8 @@
 
 ## About Me
 
-- B.E. student in AI &amp; ML at Osmania University, Hyderabad.
-- Building AI-powered SaaS products, including MedCore and EduSphere.
+- B.E. student in AI &amp; ML at NSAKCET-Affiliated by Osmania University, Hyderabad.
+- Building AI-powered SaaS products.
 - SIH 2026 Team KozmoX, working on NagarDrishti AI.
 
 ## Tech Stack
