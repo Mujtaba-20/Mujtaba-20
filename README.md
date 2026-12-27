@@ -1,8 +1,9 @@
 <div align="center">
-  <h1>Hi, I'm Mujtaba</h1>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&repeat=true&width=620&lines=AI+%26+ML+Engineering+Student;Building+Full-Stack+SaaS+%26+AI+Agents;Python+%E2%80%A2+FastAPI+%E2%80%A2+Next.js" alt="AI &amp; ML Engineering Student; Building Full-Stack SaaS &amp; AI Agents; Python • FastAPI • Next.js" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./header.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg" />
+    <img src="./header-light.svg" alt="Mohd Mujtaba Quadri — AI &amp; ML Engineer, LLM Agents, Full-Stack SaaS" width="100%" />
+  </picture>
 </div>
 
 ## About Me
@@ -26,13 +27,3 @@
 | [MedCore](https://github.com/YOUR_USERNAME/MedCore) | AI-powered SaaS for healthcare. |
 | [EduSphere](https://github.com/YOUR_USERNAME/EduSphere) | AI-powered SaaS for learning. |
 | [NagarDrishti AI](https://github.com/YOUR_USERNAME/NagarDrishti-AI) | Civic-tech AI project with SIH 2026 Team KozmoX. |
-
-## Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mujtaba-20/Mujtaba-20/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mujtaba-20/Mujtaba-20/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/Mujtaba-20/Mujtaba-20/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
